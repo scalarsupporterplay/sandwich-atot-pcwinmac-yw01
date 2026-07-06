@@ -1,4 +1,4 @@
-# 
+# Turbo sandwich attack bot herramientas para Mac OS | VIP sandwich attack bot herramientas para PC Windows. Con órdenes de take-profit y control de deslizamiento — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
